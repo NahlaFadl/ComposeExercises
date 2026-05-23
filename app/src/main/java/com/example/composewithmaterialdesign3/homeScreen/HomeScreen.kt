@@ -4,6 +4,8 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -12,12 +14,15 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Menu
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.Star
+import androidx.compose.material3.Card
+import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -37,6 +42,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.composewithmaterialdesign3.R
 import com.example.composewithmaterialdesign3.bottomBar.Tab
+import com.example.composewithmaterialdesign3.cardExample.CardExample
 import com.example.composewithmaterialdesign3.listItem.ListItemExample
 import com.example.composewithmaterialdesign3.textFiledExample.TextFiledExample
 import com.example.composewithmaterialdesign3.topBar.MainTopBar
@@ -91,7 +97,8 @@ fun HomeScreen() {
                 .fillMaxSize()
         ) {
 //            ListItemExample()
-            TextFiledExample()
+//            TextFiledExample()
+            CardExample()
         }
 
     }
