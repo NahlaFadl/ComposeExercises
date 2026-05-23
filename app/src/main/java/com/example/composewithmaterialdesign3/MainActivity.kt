@@ -17,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.example.composewithmaterialdesign3.homeScreen.HomeScreen
 import com.example.composewithmaterialdesign3.lcExample.A
 import com.example.composewithmaterialdesign3.ui.theme.ComposeWithMaterialDesign3Theme
 
@@ -26,7 +27,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ComposeWithMaterialDesign3Theme {
-                A()
+//                A()
+                HomeScreen()
             }
         }
     }

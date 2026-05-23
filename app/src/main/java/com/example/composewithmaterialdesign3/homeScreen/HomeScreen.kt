@@ -18,7 +18,9 @@ import androidx.compose.material.icons.outlined.Star
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.Checkbox
+import androidx.compose.material3.DatePicker
 import androidx.compose.material3.ElevatedCard
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
@@ -33,6 +35,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
+import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -52,6 +55,7 @@ import com.example.composewithmaterialdesign3.bottomBar.Tab
 import com.example.composewithmaterialdesign3.cardExample.CardExample
 import com.example.composewithmaterialdesign3.checkboxAndRadiobutton.CheckboxAndRadiobuttonExample
 import com.example.composewithmaterialdesign3.chipExample.ChipExample
+import com.example.composewithmaterialdesign3.datePickerExample.DatePickerExample
 import com.example.composewithmaterialdesign3.listItem.ListItemExample
 import com.example.composewithmaterialdesign3.textFiledExample.TextFiledExample
 import com.example.composewithmaterialdesign3.topBar.MainTopBar
@@ -64,6 +68,7 @@ val tabs = listOf(
     Tab("Settings", Icons.Outlined.Settings)
 )
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen() {
     var selectedTabIndex: Int by remember { mutableIntStateOf(0) }
@@ -109,7 +114,8 @@ fun HomeScreen() {
 //            TextFiledExample()
 //            CardExample()
 //            CheckboxAndRadiobuttonExample()
-            ChipExample()
+//            ChipExample()
+            DatePickerExample()
         }
 
     }
