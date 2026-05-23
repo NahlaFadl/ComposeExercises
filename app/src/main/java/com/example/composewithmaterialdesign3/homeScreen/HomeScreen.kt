@@ -14,13 +14,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.composewithmaterialdesign3.R
+import com.example.composewithmaterialdesign3.topBar.MainTopBar
 import com.example.composewithmaterialdesign3.ui.theme.ComposeWithMaterialDesign3Theme
 
 @Composable
 fun HomeScreen() {
     Scaffold(
         topBar = {
-            Text("Top bar")
+            MainTopBar()
         },
         bottomBar = {
             Text("Bottom bar")
