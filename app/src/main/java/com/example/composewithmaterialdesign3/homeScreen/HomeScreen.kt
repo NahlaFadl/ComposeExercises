@@ -15,9 +15,11 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Menu
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.Star
+import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ElevatedCard
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -28,6 +30,7 @@ import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
 import androidx.compose.runtime.Composable
@@ -48,6 +51,7 @@ import com.example.composewithmaterialdesign3.R
 import com.example.composewithmaterialdesign3.bottomBar.Tab
 import com.example.composewithmaterialdesign3.cardExample.CardExample
 import com.example.composewithmaterialdesign3.checkboxAndRadiobutton.CheckboxAndRadiobuttonExample
+import com.example.composewithmaterialdesign3.chipExample.ChipExample
 import com.example.composewithmaterialdesign3.listItem.ListItemExample
 import com.example.composewithmaterialdesign3.textFiledExample.TextFiledExample
 import com.example.composewithmaterialdesign3.topBar.MainTopBar
@@ -104,8 +108,8 @@ fun HomeScreen() {
 //            ListItemExample()
 //            TextFiledExample()
 //            CardExample()
-            CheckboxAndRadiobuttonExample()
-
+//            CheckboxAndRadiobuttonExample()
+            ChipExample()
         }
 
     }
