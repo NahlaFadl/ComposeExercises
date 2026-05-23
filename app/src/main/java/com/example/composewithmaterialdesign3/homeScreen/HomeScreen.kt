@@ -4,6 +4,11 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Home
+import androidx.compose.material.icons.outlined.Menu
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.Star
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
@@ -25,10 +30,10 @@ import com.example.composewithmaterialdesign3.topBar.MainTopBar
 import com.example.composewithmaterialdesign3.ui.theme.ComposeWithMaterialDesign3Theme
 
 val tabs = listOf(
-    Tab("Home", R.drawable.ic_home),
-    Tab("Star", R.drawable.ic_star),
-    Tab("Menu", R.drawable.ic_menu),
-    Tab("Settings", R.drawable.ic_settings)
+    Tab("Home", Icons.Outlined.Home),
+    Tab("Star", Icons.Outlined.Star),
+    Tab("Menu", Icons.Outlined.Menu),
+    Tab("Settings", Icons.Outlined.Settings)
 )
 
 @Composable
@@ -47,7 +52,7 @@ fun HomeScreen() {
                         onClick = { selectedTabIndex = index },
                         icon = {
                             Icon(
-                                painter = painterResource(tab.icon),
+                                imageVector = tab.icon,
                                 contentDescription = "${tab.name} icon"
                             )
                         },
