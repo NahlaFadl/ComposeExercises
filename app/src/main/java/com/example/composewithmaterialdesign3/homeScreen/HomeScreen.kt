@@ -3,6 +3,7 @@ package com.example.composewithmaterialdesign3.homeScreen
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -15,6 +16,7 @@ import androidx.compose.material.icons.outlined.Menu
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.Star
 import androidx.compose.material3.Card
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
@@ -24,6 +26,7 @@ import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
@@ -33,6 +36,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -43,6 +47,7 @@ import androidx.compose.ui.unit.dp
 import com.example.composewithmaterialdesign3.R
 import com.example.composewithmaterialdesign3.bottomBar.Tab
 import com.example.composewithmaterialdesign3.cardExample.CardExample
+import com.example.composewithmaterialdesign3.checkboxAndRadiobutton.CheckboxAndRadiobuttonExample
 import com.example.composewithmaterialdesign3.listItem.ListItemExample
 import com.example.composewithmaterialdesign3.textFiledExample.TextFiledExample
 import com.example.composewithmaterialdesign3.topBar.MainTopBar
@@ -98,7 +103,9 @@ fun HomeScreen() {
         ) {
 //            ListItemExample()
 //            TextFiledExample()
-            CardExample()
+//            CardExample()
+            CheckboxAndRadiobuttonExample()
+
         }
 
     }
